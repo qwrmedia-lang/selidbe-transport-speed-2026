@@ -143,12 +143,12 @@ export default function App() {
       }}>
         <div className="max-w-5xl mx-auto space-y-6 md:space-y-8 animate-fade-up mt-8 md:mt-0">
           <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-[85px] font-black uppercase leading-[1.1] tracking-tight">
-            Селидбе <span className="text-[#ff1e1e]">Београд</span><br/>
-            комби превоз ствари
+            Selidbe <span className="text-[#ff1e1e]">Beograd</span><br/>
+            kombi prevoz stvari
           </h1>
           <p className="text-lg md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed md:leading-relaxed">
-            Најпоузданија фирма за селидбе и транспорт намештаја у Београду.<br className="hidden md:block" />
-            Нудимо сигурне селидбе станова, кућа и пословних простора. Брз долазак, паковање и заштита ствари уз приступачне цене.
+            Najpouzdanija firma za selidbe i transport nameštaja u Beogradu.<br className="hidden md:block" />
+            Nudimo sigurne selidbe stanova, kuća i poslovnih prostora. Brz dolazak, pakovanje i zaštita stvari uz pristupačne cene.
           </p>
           <div className="flex flex-col sm:flex-row justify-center items-center gap-4 md:gap-5 pt-6 md:pt-8 w-full">
             <a href="tel:0645055050" className="w-full sm:w-auto px-6 py-4 md:px-10 md:py-5 bg-[#ff1e1e] hover:bg-red-700 hover:-translate-y-1 hover:shadow-[0_0_25px_rgba(255,0,0,0.5)] text-white rounded-2xl font-bold text-lg md:text-xl flex items-center justify-center gap-3 transition-all duration-300">
