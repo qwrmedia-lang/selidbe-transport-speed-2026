@@ -295,11 +295,11 @@ export default function App() {
       {/* Local SEO Section */}
       <section className="py-16 md:py-24 px-4 md:px-6 max-w-7xl mx-auto border-t border-white/5">
         <div className="text-center mb-10 md:mb-16">
-          <h2 className="text-[32px] leading-tight md:text-6xl font-black">Селидбе <span className="text-[#ff1e1e]">Београд</span> и локације</h2>
+          <h2 className="text-[32px] leading-tight md:text-6xl font-black">Selidbe <span className="text-[#ff1e1e]">Beograd</span> i lokacije</h2>
         </div>
         <div className="bg-[#101010] p-6 md:p-12 rounded-[25px] border border-[#222] text-center">
           <p className="text-base md:text-xl text-gray-300 leading-loose md:leading-[2.5] font-medium tracking-wide">
-            Transport Sped пружа услуге на целој територији Београда. Било да вам је потребна најбржа <strong>селидба Нови Београд</strong>, транспорт опреме и ствари - центар града (Врачар, Дорћол, Стари град), или комби превоз за насеља као што су Земун, Вождовац, Чукарица и Раковица, ми смо ту за вас. Покривамо све београдске општине: Палилула (Карабурма, Борча), Звездара (Миријево), Савски венац (Сењак, Дедиње), Сурчин, Батајница, Гроцка, Обреновац, Барајево и све околне градове у Србији (Панчево, Нова Пазова, Стара Пазова). Наша екипа детаљно познаје Београд, што нам гарантује избор најбоље руте, избегавање гужви и максималну ефикасност.
+            Transport Speed pruža usluge na celoj teritoriji Beograda. Bilo da vam je potrebna najbrža <strong>selidba Novi Beograd</strong>, transport opreme i stvari - centar grada (Vračar, Dorćol, Stari grad), ili kombi prevoz za naselja kao što su Zemun, Voždovac, Čukarica i Rakovica, mi smo tu za vas. Pokrivamo sve beogradske opštine: Palilula (Karaburmu, Borča), Zvezdara (Mirijevo), Savski venac (Senjak, Dedinje), Surčin, Batajnica, Grocka, Obrenovac, Barajevo i sve okolne gradove u Srbiji (Pančevo, Nova Pazova, Stara Pazova). Naša ekipa detaljno poznaje Beograd, što nam garantuje izbor najbolje rute, izbegavanje gužvi i maksimalnu efikasnost.
           </p>
         </div>
       </section>
